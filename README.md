@@ -2,7 +2,7 @@
 
 Ever wondered what your heart does on that one jump at 94%? Now you can see it.
 
-This is the official [HypeRate](https://www.hyperate.io) mod for Geometry Dash. It puts your live heart rate right into the game, and after a few attempts it shows you exactly where in a level you start to panic. It runs on [Geode](https://geode-sdk.org) and works on Windows, macOS, Android and iOS.
+This is the official [HypeRate](https://www.hyperate.io) mod for Geometry Dash ([geometry-dash.hyperate.io](https://geometry-dash.hyperate.io/)). It puts your live heart rate right into the game, and after a few attempts it shows you exactly where in a level you start to panic. It runs on [Geode](https://geode-sdk.org) and works on Windows, macOS, Android and iOS.
 
 ![Heart rate display in a level](docs/screenshots/hud-in-level.png)
 
@@ -27,7 +27,7 @@ A few smaller things: a demo mode so you can try everything without a sensor, an
 ## Getting started
 
 1. Get the HypeRate app and connect your smartwatch, fitness band or chest strap.
-2. Install the mod from the Geode mod list in Geometry Dash.
+2. Download the mod from [geometry-dash.hyperate.io](https://geometry-dash.hyperate.io/) and install it in Geometry Dash via *Geode → Settings → Install from file*.
 3. Open the mod settings, paste your HypeRate ID and press *Apply*. The status line underneath turns green once your heart rate comes in.
 
 That's it. If something doesn't work, come say hi on our [Discord](https://discord.gg/wQZu5HunUF).

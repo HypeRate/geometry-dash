@@ -14,7 +14,7 @@
 	"repository": "https://github.com/HypeRate/geometry-dash",
 	"tags": ["enhancement", "interface", "customization", "gameplay", "online"],
 	"links": {
-		"homepage": "https://www.hyperate.io",
+		"homepage": "https://geometry-dash.hyperate.io/",
 		"community": "https://discord.gg/wQZu5HunUF"
 	},
 	"dependencies": {
