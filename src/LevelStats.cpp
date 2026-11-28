@@ -7,7 +7,7 @@ using namespace geode::prelude;
 namespace {
     constexpr int kFormatVersion = 1;
 
-    std::filesystem::path statsPath() {
+    asp::fs::Path statsPath() {
         return Mod::get()->getSaveDir() / "level-stats.json";
     }
 
@@ -106,7 +106,7 @@ void LevelStats::load() {
     if (m_loaded) return;
     m_loaded = true;
 
-    if (!std::filesystem::exists(statsPath())) return;
+    if (!statsPath().exists()) return;
     auto json = file::readJson(statsPath());
     if (!json) {
         log::warn("Could not read level stats: {}", json.unwrapErr());

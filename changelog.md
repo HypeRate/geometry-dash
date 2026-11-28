@@ -1,3 +1,8 @@
+# v1.0.1
+- Support for Geometry Dash 2.2091 and Geode 6
+- The mod's homepage is now geometry-dash.hyperate.io
+- Checks for new versions on startup and lets you know in the main menu
+
 # v1.0.0
 First release!
 - Live heart rate from HypeRate, just enter your HypeRate ID

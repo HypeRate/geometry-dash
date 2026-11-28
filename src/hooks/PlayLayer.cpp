@@ -25,8 +25,8 @@ class $modify(HRPlayLayer, PlayLayer) {
         float aliveTime = 0.f;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
         auto display = BpmDisplay::create();
         // The UI layer is not moved by the camera, so the HUD stays in place.

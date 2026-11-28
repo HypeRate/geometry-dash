@@ -96,7 +96,7 @@ void HypeRateClient::connect() {
     // mbedTLS has no access to the Android trust store, so we ship Mozilla's
     // CA bundle. Windows (mbedTLS) reads the system store, Apple uses its own.
     ix::SocketTLSOptions tls;
-    tls.caFile = utils::string::pathToString(Mod::get()->getResourcesDir() / "cacert.pem");
+    tls.caFile = (Mod::get()->getResourcesDir() / "cacert.pem").string();
     m_socket->setTLSOptions(tls);
 #endif
 
