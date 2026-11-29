@@ -1,0 +1,33 @@
+{
+  "name": "HypeRate for Geometry Dash",
+  "type": "Geode mod for Geometry Dash",
+  "publisher": "HypeRate",
+  "url": "https://geometry-dash.hyperate.io/",
+  "price": "free",
+  "requirements": [
+    "Geometry Dash with the Geode mod loader",
+    "HypeRate app with a supported heart rate device"
+  ],
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Android",
+    "iOS"
+  ],
+  "capabilities": [
+    "Show the player's live heart rate (BPM) in every Geometry Dash level",
+    "Color the display by heart rate zone, with zones learned automatically per player",
+    "Record heart rate over level progress for every attempt (Heart Map)",
+    "Show an all-time heatmap of a level under the progress bar",
+    "Save best run, highest heart rate and calmest clear per level on the device",
+    "Ice Cold Mode: end the attempt when the heart rate goes over a chosen limit",
+    "Customize the display: position, size, opacity and four heart styles",
+    "Demo mode with a simulated heart rate"
+  ],
+  "privacy": "Only receives heart rate data from HypeRate. No gameplay data leaves the device.",
+  "install": "https://geometry-dash.hyperate.io/#install",
+  "support": {
+    "email": "hello@hyperate.io",
+    "discord": "https://discord.gg/wQZu5HunUF"
+  }
+}

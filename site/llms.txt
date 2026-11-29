@@ -1,0 +1,48 @@
+# HypeRate for Geometry Dash
+
+> The official HypeRate mod for Geometry Dash. It shows the player's live heart rate (BPM) in every level, records it over the level progress as a "Heart Map", saves heart rate stats per level and offers an optional Ice Cold Mode. Made by HypeRate, free, for Windows, macOS, Android and iOS. Requires the Geode mod loader.
+
+## What it does
+- Live heart rate display: a heart in the corner beats at the real BPM and changes from green (calm) to yellow (tense) to red (panic).
+- Automatic zones: the mod learns the player's normal in-game heart rate and sets the color zones around it.
+- Heart Map: heart rate over level progress (0-100%) for every attempt, with peak and average, plus an all-time heatmap under the progress bar.
+- Stats per level: best run, highest heart rate and calmest clear, saved locally on the device.
+- Ice Cold Mode: the player dies when the heart rate goes over a chosen limit. It only makes the game harder.
+- Four heart styles (Pixel, Geometry, Crystal, Smooth), HUD editor for position, size and opacity, demo mode without a sensor.
+
+## Requirements
+- Geometry Dash with the Geode mod loader (current version: Geometry Dash 2.2091, Geode 6)
+- The HypeRate app with a supported smartwatch, fitness band or chest strap. No HypeRate account is needed.
+
+## Install
+1. Download the latest .geode file: https://github.com/HypeRate/geometry-dash/releases/latest/download/hyperate.gdhyperate.geode
+2. In Geometry Dash: Geode -> Settings -> Install from file, then pick the file.
+3. Open the mod settings, paste the HypeRate ID and press Apply.
+
+The mod is not listed in the Geode mod index; it is distributed by HypeRate directly.
+
+## Privacy
+The mod only receives heart rate data from HypeRate. No gameplay data leaves the device.
+
+## FAQ
+### Do I need a special sensor?
+No. Anything that works with the HypeRate app works here – most smartwatches, fitness bands and chest straps. No sensor at hand? Turn on Demo Mode in the mod settings and try everything with a simulated heart rate.
+
+### Is it free?
+Yes, the mod is free – and HypeRate itself works without an account. The HypeRate ID from the app is all that's needed.
+
+### How do I get updates?
+The mod checks for new versions when you start the game and tells you in the main menu. One click takes you to the download.
+
+### Why isn't it in the Geode mod list?
+We built this mod with a lot of help from AI tools, and the Geode mod list doesn't accept mods made that way. So we publish it here instead. We tested everything ourselves and keep maintaining it.
+
+### Does it make the game easier?
+Never. The display is just information, and Ice Cold Mode can only make you die more often.
+
+## Links
+- Website: https://geometry-dash.hyperate.io/
+- Source code and releases: https://github.com/HypeRate/geometry-dash
+- HypeRate: https://www.hyperate.io
+- Community (Discord): https://discord.gg/wQZu5HunUF
+- Contact: hello@hyperate.io

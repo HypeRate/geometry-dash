@@ -1,0 +1,26 @@
+{
+  "name": "HypeRate for Geometry Dash – FAQ",
+  "url": "https://geometry-dash.hyperate.io/#faq",
+  "questions": [
+    {
+      "question": "Do I need a special sensor?",
+      "answer": "No. Anything that works with the HypeRate app works here – most smartwatches, fitness bands and chest straps. No sensor at hand? Turn on Demo Mode in the mod settings and try everything with a simulated heart rate."
+    },
+    {
+      "question": "Is it free?",
+      "answer": "Yes, the mod is free – and HypeRate itself works without an account. The HypeRate ID from the app is all that's needed."
+    },
+    {
+      "question": "How do I get updates?",
+      "answer": "The mod checks for new versions when you start the game and tells you in the main menu. One click takes you to the download."
+    },
+    {
+      "question": "Why isn't it in the Geode mod list?",
+      "answer": "We built this mod with a lot of help from AI tools, and the Geode mod list doesn't accept mods made that way. So we publish it here instead. We tested everything ourselves and keep maintaining it."
+    },
+    {
+      "question": "Does it make the game easier?",
+      "answer": "Never. The display is just information, and Ice Cold Mode can only make you die more often."
+    }
+  ]
+}

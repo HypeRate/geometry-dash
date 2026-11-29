@@ -1,0 +1,11 @@
+# AI usage policy for https://geometry-dash.hyperate.io
+# Crawling, indexing and summarizing this site is allowed.
+User-Agent: *
+Allow: /
+
+# Structured information for AI systems
+Summary: https://geometry-dash.hyperate.io/ai/summary.json
+FAQ: https://geometry-dash.hyperate.io/ai/faq.json
+Service: https://geometry-dash.hyperate.io/ai/service.json
+LLMs: https://geometry-dash.hyperate.io/llms.txt
+Contact: hello@hyperate.io

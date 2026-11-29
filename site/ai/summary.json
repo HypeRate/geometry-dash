@@ -1,0 +1,22 @@
+{
+  "name": "HypeRate for Geometry Dash",
+  "url": "https://geometry-dash.hyperate.io/",
+  "publisher": {
+    "name": "HypeRate",
+    "url": "https://www.hyperate.io"
+  },
+  "description": "The official HypeRate mod for Geometry Dash: live heart rate in every level, a Heart Map of where the player panics, saved stats per level and an optional Ice Cold Mode.",
+  "languages": [
+    "en",
+    "de"
+  ],
+  "price": "free",
+  "platforms": [
+    "Windows",
+    "macOS",
+    "Android",
+    "iOS"
+  ],
+  "download": "https://github.com/HypeRate/geometry-dash/releases/latest/download/hyperate.gdhyperate.geode",
+  "source": "https://github.com/HypeRate/geometry-dash"
+}
