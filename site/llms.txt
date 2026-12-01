@@ -10,6 +10,9 @@
 - Ice Cold Mode: the player dies when the heart rate goes over a chosen limit. It only makes the game harder.
 - Four heart styles (Pixel, Geometry, Crystal, Smooth), HUD editor for position, size and opacity, demo mode without a sensor.
 
+## Trailer
+- 55-second trailer on YouTube: https://youtu.be/6flXl_qPrg4
+
 ## Requirements
 - Geometry Dash with the Geode mod loader (current version: Geometry Dash 2.2091, Geode 6)
 - The HypeRate app with a supported smartwatch, fitness band or chest strap. No HypeRate account is needed.
