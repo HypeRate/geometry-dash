@@ -1,3 +1,6 @@
+# v1.0.2
+- Fix the heart button missing from the pause menu on Geometry Dash 2.2091, so the Heart Map and the HUD editor can be opened again
+
 # v1.0.1
 - Support for Geometry Dash 2.2091 and Geode 6
 - The mod's homepage is now geometry-dash.hyperate.io
